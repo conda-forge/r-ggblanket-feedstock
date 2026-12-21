@@ -3,7 +3,7 @@
 
 package:
   name: r-ggblanket
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 2fe4744ef989032379075d7748f45ebe04073924234140115ae5a35f76a48cbc
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
